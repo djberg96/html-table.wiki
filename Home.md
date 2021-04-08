@@ -4,7 +4,7 @@ The html-table gem is a library for generating HTML tables using Ruby.
 
 # Synopsis
 
-```
+```ruby
 require 'html/table'
 include HTML
 
@@ -37,6 +37,8 @@ table[1] = row
 puts table.html
 
 # Output
+```
+```html
 <table border=1 bgcolor='red'>
    <tr align='left' bgcolor='green'>  # row 0
       <td>foo</td>                    # column 0
