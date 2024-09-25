@@ -9,13 +9,13 @@ require 'html/table'
 include HTML
 
 # Explicit syntax
-table = HTML::Table.new{ |t|
+table = Table.new{ |t|
   t.border  = 1
   t.bgcolor = "red"
 }
 
 # Implicit syntax
-table = HTML::Table.new do
+table = Table.new do
   border   1
   bgcolor 'red'
 end
